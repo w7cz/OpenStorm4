@@ -67,7 +67,7 @@ Storm4\moddingapi\mods\<ModName>\
 | Mode | Status |
 |---|---|
 | Adventure | Crashes (runs out of RAM) |
-| Proto Tbl | Experimental |
+| Boruto's Tale | Experimental |
 | Free Battle | Perfect (game version **1.08** is recommended, fewer bugs) |
 | Story Mode | Perfect |
 
